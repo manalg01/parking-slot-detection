@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Footage is large: keep it out of Git (share via Drive)
+data/videos/*.mp4
+data/videos/*.avi
+data/videos/*.mov
+
+# Secrets (RTSP passwords live in environment variables)
+.env
+*.local
